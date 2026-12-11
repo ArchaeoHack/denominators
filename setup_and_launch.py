@@ -15,7 +15,7 @@ from urllib.request import urlopen
 from urllib.error import URLError
 
 # Configuration
-OPENAI_API_KEY = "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"
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "")
 MODEL_SERVER_PORT = 5001
 MODEL_SERVER_URL = f"http://localhost:{MODEL_SERVER_PORT}"
 APP_HTML_PATH = Path(__file__).parent / "App.html"

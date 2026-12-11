@@ -112,7 +112,7 @@ This document lists all references, URLs, file paths, and citations found in the
 
 ### OpenAI API Key
 - **Variable**: `OPENAI_API_KEY`
-- **Example**: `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`
+- **Example**: `your-api-key-here` 
 - **Location**: `README_SETUP.md`, `setup_and_launch.py`
 
 ## Model Specifications
